@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bruno\\Documents\\Projetos\\React\\OnlinePollingVotingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09370C34-AFC5-19B7-6DE0-BABF818253FE}|OnlinePollingVotingSystem.csproj|c:\\users\\bruno\\documents\\projetos\\react\\onlinepollingvotingsystem\\services\\pollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09370C34-AFC5-19B7-6DE0-BABF818253FE}|OnlinePollingVotingSystem.csproj|solutionrelative:services\\pollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PollService.cs",
+              "DocumentMoniker": "C:\\Users\\Bruno\\Documents\\Projetos\\React\\OnlinePollingVotingSystem\\Services\\PollService.cs",
+              "RelativeDocumentMoniker": "Services\\PollService.cs",
+              "ToolTip": "C:\\Users\\Bruno\\Documents\\Projetos\\React\\OnlinePollingVotingSystem\\Services\\PollService.cs",
+              "RelativeToolTip": "Services\\PollService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:38:30.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

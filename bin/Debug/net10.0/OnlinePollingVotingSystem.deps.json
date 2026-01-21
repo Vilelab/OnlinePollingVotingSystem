@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "OnlinePollingVotingSystem/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.SpaServices.Extensions": "10.0.2"
+        },
+        "runtime": {
+          "OnlinePollingVotingSystem.dll": {}
+        }
+      },
+      "Microsoft.AspNetCore.SpaServices.Extensions/10.0.2": {
+        "runtime": {
+          "lib/net10.0/Microsoft.AspNetCore.SpaServices.Extensions.dll": {
+            "assemblyVersion": "10.0.2.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OnlinePollingVotingSystem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.AspNetCore.SpaServices.Extensions/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lXWEb8n7EfVCAxIveeFn55jJ0jAagmqGB7/NlLLvm11c6Je53Bulsx9lndSnxYfT18NzY8BJUbmrzzTkIrdKWg==",
+      "path": "microsoft.aspnetcore.spaservices.extensions/10.0.2",
+      "hashPath": "microsoft.aspnetcore.spaservices.extensions.10.0.2.nupkg.sha512"
+    }
+  }
+}
